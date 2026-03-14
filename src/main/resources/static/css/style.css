@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    /* Change the background here */
+    background: linear-gradient(135deg, #08142f, #13254d 60%, #0d1830);
+    color: #e8eefc;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 36px 20px 60px;
+}
+
+.card {
+    background: rgba(7, 18, 45, 0.92);
+    border: 1px solid rgba(80, 132, 255, 0.2);
+    border-radius: 22px;
+    padding: 24px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.22);
+}
+
+.hero-card {
+    margin-bottom: 26px;
+}
+
+h1, h2 {
+    margin-top: 0;
+}
+
+p {
+    color: #d7dff6;
+    line-height: 1.5;
+}
+
+label {
+    display: block;
+    margin: 16px 0 8px;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 14px;
+    border: 1px solid #294274;
+    background: #04102b;
+    color: white;
+    outline: none;
+}
+
+input:focus {
+    border-color: #50a4ff;
+}
+
+button {
+    margin-top: 20px;
+    width: 100%;
+    border: 0;
+    border-radius: 14px;
+    padding: 14px 16px;
+    font-size: 1rem;
+    cursor: pointer;
+    color: white;
+    background: linear-gradient(90deg, #1cb5e0, #4d84ff);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.message {
+    margin-top: 20px;
+    border-radius: 16px;
+    padding: 18px;
+    border: 1px solid rgba(38, 201, 115, 0.5);
+    background: rgba(31, 56, 88, 0.88);
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.message.error {
+    border-color: rgba(255, 100, 100, 0.5);
+}
+
+.hidden {
+    display: none;
+}
+
+.url-block {
+    margin: 12px 0;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.url-block a {
+    color: #66ddff;
+}
+
+.recent-links {
+    display: grid;
+    gap: 12px;
+}
+
+.link-item {
+    border: 1px solid rgba(92, 118, 173, 0.4);
+    border-radius: 14px;
+    padding: 14px;
+    background: rgba(9, 22, 50, 0.85);
+}
+
+.link-item .small {
+    font-size: 0.9rem;
+    color: #c0cae3;
+    margin-top: 8px;
+}
+
+.muted {
+    color: #b5c1df;
+}
+
+.copy-btn {
+    margin-top: 12px;
+    width: auto;
+    padding: 10px 14px;
+}
+
+
+.title-center {
+    text-align: center;
+}
+
+.message h3 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.copy-btn {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}

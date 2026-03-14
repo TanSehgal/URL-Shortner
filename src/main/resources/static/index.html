@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java URL Shortener</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="container">
+    <div class="card hero-card">
+        <h1 class="title-center">🔗 Java URL Shortener</h1>
+        <p>Create short links with a Spring Boot frontend + backend project.</p>
+
+        <form id="shortenForm">
+            <label for="url">Long URL</label>
+            <input id="url" name="url" type="text" placeholder="https://example.com/very/long/link" required>
+
+            <label for="customCode">Custom short code (optional)</label>
+            <input id="customCode" name="customCode" type="text" placeholder="my-link">
+
+            <button type="submit">Shorten URL</button>
+        </form>
+
+        <div id="message" class="message hidden"></div>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h2>✅ Example Google short URL</h2>
+            <p><a href="/r/google" target="_blank">http://localhost:8080/r/google</a></p>
+            <p class="muted">It redirects to Google.</p>
+        </div>
+
+        <div class="card">
+            <h2>🕘 Recent Links</h2>
+            <div id="recentLinks" class="recent-links"></div>
+        </div>
+    </div>
+</div>
+<script src="/js/script.js"></script>
+</body>
+</html>
